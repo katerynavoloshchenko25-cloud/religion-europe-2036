@@ -1,0 +1,4 @@
+measure,actual_2017,pred_base,range_lo,range_hi,abs_err_base,abs_err_naive_2008,inside_range
+believe,0.4366,0.5202,0.5129,0.5275,0.0836,0.1395,False
+belong,0.3802,0.4201,0.4132,0.4269,0.0399,0.1048,False
+practice,0.1645,0.2109,0.1981,0.2237,0.0464,0.0734,False
